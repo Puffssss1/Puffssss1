@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 I’m a software developer exploring backend development with NestJS, and API design.<br>🛠️ I enjoy building real world projects and aspire to become a tech founder or contribute to a project <br> that makes a meaningful impact and becomes well known.<br>🌱 Currently exploring more about TypeScript, Python, Java database design, and clean <br>💡 I like experimenting with full stack projects, from Next.js frontends to backend APIs.<br>🐧 Comfortable working on Linux and diving into dev tools like Docker, Git, and Postman.
+👨‍💻 I’m an aspiring software developer exploring backend development with NestJS, and API design.<br>🛠️ I enjoy building real world projects and aspire to become a tech founder or contribute to a project <br> that makes a meaningful impact and becomes well known.<br>🌱 Currently exploring more about TypeScript, Python, Java database design, and clean <br>💡 I like experimenting with full stack projects, from Next.js frontends to backend APIs.<br>🐧 Comfortable working on Linux and diving into dev tools like Docker, Git, and Postman.
 
 
 ## 🌐 Socials:
