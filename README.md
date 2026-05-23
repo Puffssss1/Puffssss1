@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 QA Engineer by profession, software developer at heart — currently deepening my skills in backend development with NestJS and API design.<br>
+👨‍💻 QA Engineer by profession, software developer at heart — currently deepening my skills in backend development with NestJS and API design and automation framwork with Playwright and selenium<br>
 🛠️ I enjoy building real-world projects and aspire to become a tech founder or contribute to a project that makes a meaningful impact and becomes well known.<br>
 🌱 Currently exploring more about TypeScript, Python, Java, database design, and clean architecture.<br>
 💡 I like experimenting with full stack projects, from Next.js frontends to backend APIs.<br>
